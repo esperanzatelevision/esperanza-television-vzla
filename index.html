@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07130d">
+  <meta name="description" content="Esperanza Televisión Vzla: señal cristiana desde Caracas, Venezuela. Música, palabra y esperanza para tu vida.">
+  <title>Esperanza Televisión Vzla | Desde Caracas, Venezuela</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <style>
+    :root{color-scheme:dark;--bg:#07130d;--panel:#102019;--green:#16a34a;--lime:#65d58b;--gold:#e4c66b;--text:#f7f8f5;--muted:#c0cbc3;--line:rgba(255,255,255,.13)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+    .topline{height:5px;background:linear-gradient(90deg,#087a37,var(--lime),var(--gold),#087a37)}
+    header{border-bottom:1px solid var(--line);background:rgba(7,19,13,.92)}.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand-mark{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#3cbd6c,#075126 70%);border:2px solid #8ce2a7;box-shadow:0 0 22px #1a914555;font-size:25px}.brand-name{font-weight:850;letter-spacing:.02em;line-height:1.15}.brand-name small{display:block;color:var(--lime);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;margin-top:4px}.nav a.live-link{background:var(--green);padding:10px 17px;border-radius:999px;text-decoration:none;font-weight:750}.nav a.live-link:hover,.button:hover{background:#13843f}
+    .hero{padding:76px 0 62px;background:radial-gradient(ellipse at 75% 15%,#16462a 0,transparent 46%),linear-gradient(150deg,#0b1c12,#07130d 62%)}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}.eyebrow{color:var(--lime);font-size:.82rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.hero h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.02;letter-spacing:-.045em;margin:15px 0 20px}.hero h1 span{color:var(--lime)}.hero p{color:var(--muted);font-size:1.12rem;max-width:570px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;background:var(--green);border:1px solid var(--green);border-radius:8px;text-decoration:none;font-weight:800}.button.secondary{background:transparent;border-color:var(--line)}.button.secondary:hover{border-color:var(--lime);background:#ffffff0b}
+    .visual{min-height:300px;border:1px solid #ffffff24;border-radius:22px;background:linear-gradient(140deg,#143f28,#0b2015);display:grid;place-items:center;position:relative;overflow:hidden}.visual:before,.visual:after{content:"";position:absolute;border:1px solid #77d39338;border-radius:50%;width:310px;height:310px}.visual:after{width:230px;height:230px}.orb{width:164px;height:164px;border-radius:50%;display:grid;place-items:center;background:#050806;border:3px solid #dfe9e1;box-shadow:0 0 0 8px #ffffff18,0 0 60px #28a45655;z-index:1;font-size:74px}.visual-caption{position:absolute;bottom:22px;color:#dce9df;font-weight:750;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
+    section{padding:66px 0}.section-title{text-align:center;margin:0 auto 34px;max-width:700px}.section-title h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin:0 0 12px}.section-title p{color:var(--muted);margin:0}.player-card{max-width:900px;margin:auto;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 24px 70px #0005}.player-head{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:0 4px 14px}.player-head h3{margin:0;font-size:1.05rem}.badge{display:flex;align-items:center;gap:7px;color:#ffc2c2;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em}.dot{width:8px;height:8px;background:#e33;border-radius:50%;box-shadow:0 0 12px #f44}.video-box{aspect-ratio:16/9;background:#020403;border-radius:11px;overflow:hidden;position:relative}video{width:100%;height:100%;display:block;background:#020403}.player-message{color:#d8e2da;text-align:center;padding:10px 4px 0;font-size:.9rem}.player-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:16px}.small-note{color:#91a096;font-size:.78rem;text-align:center;margin:12px 0 0}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:25px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#102219,#0b1710)}.feature .icon{font-size:1.7rem}.feature h3{margin:12px 0 6px}.feature p{margin:0;color:var(--muted)}.mission{background:#0b1a11;border-block:1px solid var(--line)}.mission blockquote{margin:0 auto;max-width:800px;text-align:center;font-size:clamp(1.4rem,3vw,2.3rem);font-weight:750;line-height:1.35}.mission blockquote span{color:var(--gold)}
+    footer{padding:28px 0;color:#aab8ad;font-size:.9rem}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.footer-inner p{margin:0}.footer-inner a{color:var(--lime)}
+    @media(max-width:760px){.hero{padding:54px 0}.hero-grid{grid-template-columns:1fr;gap:30px}.visual{min-height:240px}.features{grid-template-columns:1fr}.nav{min-height:68px}.brand-mark{width:42px;height:42px}.player-card{padding:12px}.player-head{align-items:flex-start;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Esperanza Televisión Vzla, inicio">
+        <span class="brand-mark" aria-hidden="true">🕊️</span>
+        <span class="brand-name">Esperanza Televisión<small>Desde Caracas, Venezuela</small></span>
+      </a>
+      <a class="live-link" href="#en-vivo">▶ Ver en vivo</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Una señal de fe y esperanza</div>
+          <h1>Buenas noticias.<br><span>Esperanza para tu vida.</span></h1>
+          <p>Somos Esperanza Televisión Vzla, transmitiendo desde Caracas, Venezuela. Música, palabra y contenido para acompañarte y acercarte a Dios.</p>
+          <div class="actions"><a class="button" href="#en-vivo">▶&nbsp; Ver televisión en vivo</a><a class="button secondary" href="#nosotros">Conócenos</a></div>
+        </div>
+        <div class="visual" aria-label="Identidad de Esperanza Televisión">
+          <div class="orb" aria-hidden="true">🕊️</div><div class="visual-caption">Esperanza Televisión Vzla</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="en-vivo">
+      <div class="wrap">
+        <div class="section-title"><div class="eyebrow">Conéctate ahora</div><h2>Señal en vivo</h2><p>Acompáñanos desde cualquier lugar. Pulsa reproducir para comenzar a ver.</p></div>
+        <div class="player-card">
+          <div class="player-head"><h3>Esperanza Televisión Vzla</h3><span class="badge"><span class="dot"></span> En vivo</span></div>
+          <div class="video-box"><video id="tv-player" controls playsinline preload="none" aria-label="Transmisión en vivo de Esperanza Televisión Vzla"></video></div>
+          <div id="player-message" class="player-message" role="status" aria-live="polite">Pulsa reproducir para conectarte a la señal.</div>
+          <div class="player-actions"><a class="button secondary" href="https://ssh101stream.ssh101.com/akamaissh101/ssh101/1273xonas/playlist.m3u8" target="_blank" rel="noopener noreferrer">Abrir señal directamente</a></div>
+          <p class="small-note">Si la señal no inicia, puede estar temporalmente fuera de línea o tener restricciones de reproducción.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mission" id="nosotros">
+      <div class="wrap">
+        <div class="section-title"><div class="eyebrow">Desde Caracas, Venezuela</div><h2>Un mensaje que edifica</h2></div>
+        <blockquote>“No somos una opción más, <span>somos la opción que te hace bien.</span>”</blockquote>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-title"><div class="eyebrow">Nuestra programación</div><h2>Fe, música y compañía</h2><p>Una señal cristiana para acompañarte todos los días.</p></div>
+        <div class="features">
+          <article class="feature"><div class="icon" aria-hidden="true">🎶</div><h3>Música que inspira</h3><p>Alabanzas y música cristiana para llenar tu día de esperanza.</p></article>
+          <article class="feature"><div class="icon" aria-hidden="true">📖</div><h3>Palabra que alimenta</h3><p>Mensajes de fe para fortalecer el corazón y acercarte a Dios.</p></article>
+          <article class="feature"><div class="icon" aria-hidden="true">🌎</div><h3>Desde Venezuela</h3><p>Transmitiendo desde Caracas para nuestra comunidad, dondequiera que esté.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><p>© <span id="year"></span> Esperanza Televisión Vzla. Todos los derechos reservados.</p><p>Desde Caracas, Venezuela · <a href="#inicio">Volver arriba ↑</a></p></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
+  <script>
+    (() => {
+      const video = document.getElementById('tv-player');
+      const message = document.getElementById('player-message');
+      const stream = 'https://ssh101stream.ssh101.com/akamaissh101/ssh101/1273xonas/playlist.m3u8';
+      document.getElementById('year').textContent = new Date().getFullYear();
+      if (video.canPlayType('application/vnd.apple.mpegurl')) {
+        video.src = stream;
+        video.addEventListener('error', () => { message.textContent = 'No se pudo cargar la señal. Intenta de nuevo más tarde o abre la señal directamente.'; });
+      } else if (window.Hls && Hls.isSupported()) {
+        const hls = new Hls();
+        hls.loadSource(stream);
+        hls.attachMedia(video);
+        hls.on(Hls.Events.MANIFEST_PARSED, () => { message.textContent = 'Señal lista. Pulsa reproducir para comenzar.'; });
+        hls.on(Hls.Events.ERROR, (_event, data) => {
+          if (data.fatal) message.textContent = 'No se pudo conectar a la señal. Puede estar fuera de línea o el servidor puede limitar la reproducción en esta página.';
+        });
+      } else {
+        message.textContent = 'Este navegador no es compatible con la reproducción HLS. Prueba otro navegador o abre la señal directamente.';
+      }
+    })();
+  </script>
+</body>
+</html>
